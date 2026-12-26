@@ -7,12 +7,6 @@ ro.audio.monitorRotation=true
 # Camera
 persist.vendor.camera.physical.num=4
 
-# Display
-persist.sys.sf.color_mode=7
-ro.surface_flinger.has_wide_color_display=false
-ro.surface_flinger.set_idle_timer_ms=0
-ro.surface_flinger.set_touch_timer_ms=0
-
 # Fingerprint
 vendor.false_touch_quality=25
 
@@ -21,3 +15,8 @@ ro.hardware.keystore_desede=true
 
 # Radio
 ro.vendor.radio.imei.sv=29
+
+# Surfaceflinger
+persist.sys.sf.color_mode=7
+ro.surface_flinger.has_wide_color_display=false
+ro.surface_flinger.set_touch_timer_ms=200
